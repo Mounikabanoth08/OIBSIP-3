@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter | Task 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="converter-card">
+        <h2>Temp<span>Convert</span></h2>
+        
+        <div class="input-section">
+            <div class="input-box">
+                <label>Degrees</label>
+                <input type="number" id="tempInput" placeholder="0">
+            </div>
+            
+            <div class="input-box">
+                <label>From Unit</label>
+                <select id="fromUnit">
+                    <option value="C">Celsius (°C)</option>
+                    <option value="F">Fahrenheit (°F)</option>
+                    <option value="K">Kelvin (K)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="result-display">
+            <div class="result-item">
+                <span id="resTitle1">Fahrenheit</span>
+                <h3 id="resVal1">--</h3>
+            </div>
+            <div class="result-divider"></div>
+            <div class="result-item">
+                <span id="resTitle2">Kelvin</span>
+                <h3 id="resVal2">--</h3>
+            </div>
+        </div>
+
+        <button class="clear-btn" id="clearBtn">Clear All</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
